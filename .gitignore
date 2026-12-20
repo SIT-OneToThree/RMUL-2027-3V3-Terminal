@@ -1,0 +1,10 @@
+*.zip
+*.log
+.deps/
+build/
+tmp/
+.venv/
+__pycache__/
+*.pyc
+knowledge-base/logs/*.md
+!knowledge-base/logs/README.md

@@ -1,0 +1,44 @@
+# Version placeholders only. Replace every endpoint and rule with the current
+# official communication protocol before field use.
+version: 1
+
+protocol:
+  year: 2027
+  version: V1.0.0
+  released: 2026-10-29
+  pdf_md5: 1ce2ec4322d6eb989122f6b651ef96a1
+  proto_sha256: 2069328dce0842843c8632dc55db349f92137e1e702fee31cb143f2bf4802f18
+
+mqtt:
+  host: 192.168.12.1
+  port: 3333
+  client_id: rm-terminal-red-3
+  keep_alive_s: 5
+  clean_session: true
+  reconnect_min_ms: 200
+  reconnect_max_ms: 5000
+
+video:
+  bind_address: 0.0.0.0
+  udp_port: 3334
+  max_datagram_bytes: 1400
+  stale_after_ms: 150
+  decoder: hevc
+  prefer_hardware_decode: true
+  drop_late_frames: true
+
+safety:
+  command_rate_hz: 75
+  event_command_rate_hz: 10
+  custom_control_max_bytes: 60
+  custom_upload_max_bytes: 300
+  mqtt_stale_after_ms: 300
+  video_stale_after_ms: 250
+  require_running_phase_for_action_commands: true
+  require_fresh_game_state: true
+  require_fresh_video: false
+
+logging:
+  directory: logs/runtime
+  flush_each_record: true
+  keep_days: 14

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 1,
+  "protocol": {
+    "name": "RoboMaster 2026 机甲大师高校系列赛通信协议",
+    "version": "2.0.0",
+    "published_on": "2026-06-26",
+    "redistribution": "external-reference-only"
+  },
+  "canonical_schema": "src/network/proto/robomaster.proto",
+  "alignment_status": "in-progress",
+  "migration_target": {
+    "name": "RoboMaster 2027 机甲大师高校系列赛通信协议",
+    "version": "1.0.0",
+    "published_on": "2026-10-29",
+    "stage": 7,
+    "implemented_scope": "Stages 1-6 RMUL data/HUD/settlement/settings/tactical; sparse static/dynamic/module/logistics state; explicit keyboard release; independent 75Hz control budgets and 60B CustomControl; raw CustomByteBlock with opt-in team formats; MapClickCmd/MapClickInfo routing",
+    "scope_document": "docs/development/rmul2027-transport.md",
+    "remaining_gaps": "Map coordinate calibration and mode/type document ambiguity; other message presence and legacy outpost semantics; real engine/hardware validation"
+  },
+  "verified_sections": [
+    "2.2.3",
+    "2.2.14",
+    "2.2.21",
+    "2.2.30"
+  ],
+  "known_gaps_document": "docs/maintainers/protocol-convergence-plan.md"
+}

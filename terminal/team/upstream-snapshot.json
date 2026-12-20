@@ -1,0 +1,15 @@
+{
+  "upstream_repo": "https://github.com/Yang9008-max/27RM_Terminal",
+  "upstream_commit": "9c7aca8e64e97fc9b9f32b5a96fb63ff058af3b1",
+  "upstream_commit_date": "2026-11-26T19:11:19+08:00",
+  "license": "MIT",
+  "mode": "source-tests-docs-sim-tools snapshot; resources excluded",
+  "local_baseline_commit": "2ff9aa0",
+  "local_baseline_tag": "team-upstream-9c7aca8-20261208",
+  "file_count": 426,
+  "total_bytes": 16492533,
+  "excluded_top_level": [
+    "resources/"
+  ],
+  "fetched_at": "2026-12-08"
+}

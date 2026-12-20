@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoboMaster 自定义终端操作台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="terminal-shell">
+    <header class="topbar">
+      <div class="identity">
+        <div class="mark">RM</div>
+        <div>
+          <div class="title">自定义终端</div>
+          <div class="subtitle">TERMINAL 02 · RED SIDE</div>
+        </div>
+      </div>
+
+      <div class="match-strip">
+        <div class="stage-block">
+          <span class="live-dot"></span>
+          <span id="phase">比赛中</span>
+          <time id="matchClock">03:59</time>
+        </div>
+        <div class="score-block">
+          <span>红方</span>
+          <strong id="redScore">1</strong>
+          <i>:</i>
+          <strong id="blueScore">0</strong>
+          <span>蓝方</span>
+        </div>
+      </div>
+
+      <div class="system-strip">
+        <span>协议 2027 V1.0.0</span>
+        <span class="system-ok" id="systemState">系统正常</span>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="video-panel" id="videoPanel" aria-label="机器人第一视角视频">
+        <img class="camera-feed" src="mock_camera.png" alt="模拟机器人第一视角">
+        <div class="video-shade"></div>
+
+        <div class="video-topline">
+          <div class="feed-label">
+            <span class="feed-indicator"></span>
+            <span>FPV · INFANTRY 3</span>
+            <span class="simulated">模拟画面</span>
+          </div>
+          <div class="feed-quality">
+            <span>1080P</span>
+            <span>60 FPS</span>
+            <span id="videoLatency">21 ms</span>
+          </div>
+        </div>
+
+        <div class="center-reticle" aria-hidden="true">
+          <span class="reticle-h"></span>
+          <span class="reticle-v"></span>
+          <span class="reticle-dot"></span>
+        </div>
+
+        <div class="target-box" aria-hidden="true">
+          <span class="corner tl"></span>
+          <span class="corner tr"></span>
+          <span class="corner bl"></span>
+          <span class="corner br"></span>
+          <span class="target-label">TRACK 03</span>
+        </div>
+
+        <div class="video-bottomline">
+          <div class="heading">
+            <span class="heading-mark">N</span>
+            <span>035°</span>
+            <span>云台稳定</span>
+          </div>
+          <div class="stream-metrics">
+            <span id="bitrate">7.8 Mbit/s</span>
+            <span id="frameAge">16 ms</span>
+            <span id="packetLoss">丢包 0.2%</span>
+          </div>
+        </div>
+
+        <div class="video-alert" id="videoAlert" hidden>
+          <strong id="videoAlertTitle">视频断流</strong>
+          <span id="videoAlertDetail">最后有效帧 842 ms 前，输入已禁止</span>
+        </div>
+      </section>
+
+      <aside class="telemetry" aria-label="机器人状态">
+        <div class="robot-head">
+          <div>
+            <div class="eyebrow">ROBOT STATUS</div>
+            <h1>步兵 3</h1>
+          </div>
+          <div class="robot-online" id="robotOnline">
+            <span></span> ONLINE
+          </div>
+        </div>
+
+        <section class="health-block">
+          <div class="metric-heading">
+            <span>装甲血量</span>
+            <strong><span id="hpValue">287</span><small>/ 300</small></strong>
+          </div>
+          <div class="bar hp-bar"><span id="hpFill"></span></div>
+          <div class="armor-row">
+            <span>FRONT 96</span>
+            <span>LEFT 81</span>
+            <span>RIGHT 63</span>
+            <span>BACK 47</span>
+          </div>
+        </section>
+
+        <section class="weapon-grid">
+          <div class="weapon-metric">
+            <span>枪口热量</span>
+            <strong><span id="heatValue">38</span><small> / 230</small></strong>
+            <div class="bar heat-bar"><span id="heatFill"></span></div>
+          </div>
+          <div class="weapon-metric">
+            <span>允许发弹量</span>
+            <strong><span id="ammoValue">168</span><small> 发</small></strong>
+            <div class="ammo-note" id="ammoNote">射击可用</div>
+          </div>
+        </section>
+
+        <section class="power-row">
+          <div><span>底盘功率</span><strong>64 W</strong></div>
+          <div><span>缓冲能量</span><strong>54 J</strong></div>
+          <div><span>初速</span><strong>24.8 m/s</strong></div>
+        </section>
+
+        <section class="modules">
+          <div class="section-title">
+            <span>模块状态</span>
+            <span>10 / 10 在线</span>
+          </div>
+          <div class="module-grid">
+            <span class="ok">底盘</span>
+            <span class="ok">云台</span>
+            <span class="ok">发射</span>
+            <span class="ok">装甲</span>
+            <span class="ok">测速</span>
+            <span class="ok">图传</span>
+            <span class="ok">主控</span>
+            <span class="ok">RFID</span>
+          </div>
+        </section>
+
+        <section class="events">
+          <div class="section-title">
+            <span>关键事件</span>
+            <span>LAST 60 S</span>
+          </div>
+          <ol>
+            <li><time>03:18</time><span>命中敌方装甲 · 20</span></li>
+            <li><time>02:56</time><span>获得防御增益 25%</span></li>
+            <li><time>02:41</time><span>枪口热量接近上限</span></li>
+          </ol>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="statusbar">
+      <div class="status-item" id="mqttStatus">
+        <span class="status-dot ok"></span>
+        <span>MQTT</span>
+        <strong>12 ms</strong>
+      </div>
+      <div class="status-item" id="videoStatus">
+        <span class="status-dot ok"></span>
+        <span>视频</span>
+        <strong>LIVE</strong>
+      </div>
+      <div class="status-item">
+        <span class="status-dot ok"></span>
+        <span>输入源</span>
+        <strong>键鼠</strong>
+      </div>
+      <div class="status-item">
+        <span class="status-dot ok"></span>
+        <span>控制频率</span>
+        <strong>75 Hz</strong>
+      </div>
+      <div class="status-item status-wide" id="safetyStatus">
+        <span class="status-dot ok"></span>
+        <span>动作许可</span>
+        <strong id="safetyText">允许操作</strong>
+        <em id="safetyReason">比赛状态新鲜 · 输入源已确认</em>
+      </div>
+      <div class="status-item session">
+        <span>SESSION</span>
+        <strong>2026-12-08 · R1</strong>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

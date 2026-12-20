@@ -1,0 +1,220 @@
+{
+  "description": "Explicit team modifications to upstream-owned files. Every other imported upstream file must remain byte-identical.",
+  "overrides": [
+    {
+      "path": "AGENTS.md",
+      "expected_git_blob_sha1": "16ecc9f726d972d1abf7a1c19298c05efc4c0e0c",
+      "reason": "Correct the original author's checkout path to the team production directory."
+    },
+    {
+      "path": "src/widgets/VideoBackgroundWidget.cpp",
+      "expected_git_blob_sha1": "35d4d48fdeb785ae89999b3e509a0aabb6ef67ec",
+      "reason": "Show a visible, frame-age video stale overlay after 1.5 seconds without a decoded frame."
+    },
+    {
+      "path": "src/widgets/VideoBackgroundWidget.h",
+      "expected_git_blob_sha1": "317fc9bedb9e800b3664b441dcecd32788e7d5b2",
+      "reason": "Expose the stale state for testing and add the watchdog timer state."
+    },
+    {
+      "path": "tests/unit/test_video_background_widget.cpp",
+      "expected_git_blob_sha1": "5d642aa762887c22945470d9891550856a0c6929",
+      "reason": "Regression-test stale entry, recovery and stop behavior."
+    },
+    {
+      "path": "config.example.json",
+      "expected_git_blob_sha1": "fa47cf1889cefc8a31468d9f9450f3cb430783fd",
+      "reason": "Restrict the example client identity to the six RMUL 3V3 active robots."
+    },
+    {
+      "path": "sim/server/state_manager.py",
+      "expected_git_blob_sha1": "8961d9de49b5103f0be32e73fd6062e69df69247",
+      "reason": "Expose the six active 3V3 robot IDs separately from the eight protocol slots."
+    },
+    {
+      "path": "sim/server/static/app.js",
+      "expected_git_blob_sha1": "90e63da44e021800c63a0c57b97a57c62c1c9f22",
+      "reason": "Show and drag only the six active 3V3 robots while preserving the protocol slot array."
+    },
+    {
+      "path": "sim/server/static/index.html",
+      "expected_git_blob_sha1": "cf9cfaa23bb2d355cf8638017400ef01ebbc8213",
+      "reason": "Label and select only the six active 3V3 robots in the simulator UI."
+    },
+    {
+      "path": "sim/tests/test_rmul2027_data.py",
+      "expected_git_blob_sha1": "c31ed14062ceb1fdd160ee16df18c076ce2a2620",
+      "reason": "Assert that simulator protocol slots and active 3V3 IDs stay separated."
+    },
+    {
+      "path": "src/config/ConfigManager.cpp",
+      "expected_git_blob_sha1": "43e1c58c1d819c17655a65b5b0669a06a9a16d89",
+      "reason": "Accept only red 1/3/7 and blue 101/103/107 as client identities."
+    },
+    {
+      "path": "src/core/GameConstants.h",
+      "expected_git_blob_sha1": "b3a243fcfa6806a49e5a67410003f9f3c5171b7e",
+      "reason": "Centralize the RMUL 3V3 roster, protocol slots and 300-second match time."
+    },
+    {
+      "path": "src/core/GameData.h",
+      "expected_git_blob_sha1": "8fe5510a0c956f35c127d3e884c75fdb6ac0f2d3",
+      "reason": "Use the RMUL 3V3 five-minute default match time."
+    },
+    {
+      "path": "src/core/TacticalAnalyzer.cpp",
+      "expected_git_blob_sha1": "d477c2862d9012e08040bc7cd3dcf931b8b6611d",
+      "reason": "Build tactical lists and mock data from the three active robots per team."
+    },
+    {
+      "path": "src/devhooks/ClientDevHooks.cpp",
+      "expected_git_blob_sha1": "bbc0d9de2405a64610125bb5f62e40eae44fa4ee",
+      "reason": "Expose only active 3V3 robots through the development state endpoint."
+    },
+    {
+      "path": "src/qml/Tactical/TacticalMock.qml",
+      "expected_git_blob_sha1": "5464389e6f10d6800fa79b12ace4214622b6a57f",
+      "reason": "Keep the optional tactical demo aligned with RMUL 3V3."
+    },
+    {
+      "path": "src/simulator/ProtocolSimulator.cpp",
+      "expected_git_blob_sha1": "3a447dd1e0b6e4f2b9cf8458378bc4a386665207",
+      "reason": "Apply compatible simulator actions to the six active 3V3 robots."
+    },
+    {
+      "path": "tests/unit/test_config_manager_video.cpp",
+      "expected_git_blob_sha1": "e0b03d7a3c546d3fcd32242ef5952a9ea34453d2",
+      "reason": "Test that 3V3 IDs are accepted and reserved or legacy IDs are rejected."
+    },
+    {
+      "path": "tests/unit/test_rmul2027_data.cpp",
+      "expected_git_blob_sha1": "53991cbb7ab3bac2ea3111efcb23f63a07ec0716",
+      "reason": "Test active RMUL data and 12 m x 8 m minimap coordinate normalization."
+    },
+    {
+      "path": "tests/unit/test_tactical_analyzer.cpp",
+      "expected_git_blob_sha1": "0f18af253316885b1bc99c468f1307cf54d077a4",
+      "reason": "Assert three active tactical robots per side."
+    },
+    {
+      "path": "CMakeLists.txt",
+      "expected_git_blob_sha1": "abd4049ff85ca78c866db68b5d181b71beea3138",
+      "reason": "Build the RM 2027 serial codec, QSerialPort transport and field probe."
+    },
+    {
+      "path": "config.example.json",
+      "expected_git_blob_sha1": "b136d08d9720001fe5274b953a2bbc8ea717df03",
+      "reason": "Remove engineer and aerial roles from the RMUL 3V3 example configuration."
+    },
+    {
+      "path": "sim/server/main.py",
+      "expected_git_blob_sha1": "394fce3b6a699772cb45a51e5b38db179cea8332",
+      "reason": "Reject non-3V3 web commands for rune, air support, dart and tech-core flows."
+    },
+    {
+      "path": "sim/server/match_simulation_engine.py",
+      "expected_git_blob_sha1": "38db82f60be2ea5b7ae3af1017aef6e6ed28f731",
+      "reason": "Limit the simulation timeline and events to heavy, infantry and sentry in 3V3."
+    },
+    {
+      "path": "sim/server/mqtt_publisher.py",
+      "expected_git_blob_sha1": "f33d7924e56712ea407fab2d22feff5139131153",
+      "reason": "Stop publishing and accepting non-3V3 rune, air-support, dart and tech-core traffic."
+    },
+    {
+      "path": "sim/server/static/index.html",
+      "expected_git_blob_sha1": "488275436eb85d7fc85149c359b2b0369c8fa923",
+      "reason": "Hide simulator controls that do not belong to RMUL 3V3."
+    },
+    {
+      "path": "sim/tests/test_match_simulation_engine.py",
+      "expected_git_blob_sha1": "0ae82827b8627de429b93dad77e0f351c5bb7511",
+      "reason": "Regression-test the 3V3-only event timeline and infantry respawn flow."
+    },
+    {
+      "path": "src/core/GameData.cpp",
+      "expected_git_blob_sha1": "fb37746697aee5d2288296493a9c04ad9beb30c4",
+      "reason": "Ignore non-3V3 events and normalize minimap positions to the 12 m x 8 m field."
+    },
+    {
+      "path": "src/network/NetworkManager.cpp",
+      "expected_git_blob_sha1": "aef4896527e11a58a17d143a860b8d6c6299cd07",
+      "reason": "Reject air-support commands because they are outside RMUL 3V3."
+    },
+    {
+      "path": "tests/CMakeLists.txt",
+      "expected_git_blob_sha1": "d46afb99c96443b6721cd0549f24e977bfdd9a9c",
+      "reason": "Register serial and RMUL 3V3 minimap regression coverage."
+    },
+    {
+      "path": "tests/test_mqtt_parsing.cpp",
+      "expected_git_blob_sha1": "d412721a41377b7dbc0bba3e566609496e843f10",
+      "reason": "Assert that air-support status topics do not create 3V3 business state."
+    },
+    {
+      "path": "tests/unit/test_game_data.cpp",
+      "expected_git_blob_sha1": "7dfc717fb2ee6cefa4901158162d67060d057eb4",
+      "reason": "Regression-test disabled air-support events and status updates."
+    },
+    {
+      "path": "src/network/RmSerialFrame.cpp",
+      "expected_git_blob_sha1": "24a027729e6e548bfc105918407830c7dd84e057",
+      "reason": "Added RM 2027 0x0310/0x0311 framing, CRC and stream decoder implementation."
+    },
+    {
+      "path": "src/network/RmSerialFrame.h",
+      "expected_git_blob_sha1": "e40d527baabe8640844b68593fa7c7004f41aff9",
+      "reason": "Added the serial codec public interface and protocol constants."
+    },
+    {
+      "path": "src/network/RmSerialTransport.cpp",
+      "expected_git_blob_sha1": "54c27d91169edebaeb62e7a54aa1da8e35024621",
+      "reason": "Added Qt 8N1/no-flow transport and advance sequence only after a successful write queue."
+    },
+    {
+      "path": "src/network/RmSerialTransport.h",
+      "expected_git_blob_sha1": "1dad1c42585bb29f3178dda5182f8ec2133d8b9d",
+      "reason": "Added the serial transport Qt signals and public API."
+    },
+    {
+      "path": "tests/unit/test_rm_serial_frame.cpp",
+      "expected_git_blob_sha1": "5031bf735f8bf9271f0801a0dd76c898bf454b81",
+      "reason": "Added official golden-frame, length, CRC and stream-resynchronization coverage."
+    },
+    {
+      "path": "tools/serial/rm_serial_probe.cpp",
+      "expected_git_blob_sha1": "6b6725d306d0e3ed90b99b972da809dd71ef8fcd",
+      "reason": "Added deployment self-test, required-command exit codes and TX/RX statistics."
+    },
+    {
+      "path": "src/qml/TabStatsPanel.qml",
+      "expected_git_blob_sha1": "4b5869a07f121481d77bd71540b22a9a529cb771",
+      "reason": "Display only the RMUL 3V3 roster and remove legacy dart/roster wording."
+    },
+    {
+      "path": "src/qml/MiniMap.qml",
+      "expected_git_blob_sha1": "725c0e64c54a5f5d3998e02219adff4a6a00c8a2",
+      "reason": "Replace the legacy 7V7 minimap with the RMUL 3V3 field and six active robots."
+    },
+    {
+      "path": "tests/unit/test_minimap_3v3.cpp",
+      "expected_git_blob_sha1": "e5defa70237e7fe49ac56cb36b2b566d4dec48dd",
+      "reason": "Added a render regression for the six-robot RMUL 3V3 minimap."
+    },
+    {
+      "path": "src/qml/RobotStatsTable.qml",
+      "expected_git_blob_sha1": "602d051217d1a0e20786ce0600ced56a21bd9ffa",
+      "reason": "Limit the default statistics table to heavy, infantry and sentry."
+    },
+    {
+      "path": "src/qml/RobotStatsRow.qml",
+      "expected_git_blob_sha1": "d20978132f68f246e405e0a4008cc1fb67e943e9",
+      "reason": "Use heavy as the default robot label."
+    },
+    {
+      "path": "src/qml/LeftBottomPanel.qml",
+      "expected_git_blob_sha1": "62d9524b93a87c1d3ffcd582db33388b7118e594",
+      "reason": "Disable engineer and aerial asset selection in the active 3V3 operator panel."
+    }
+  ]
+}

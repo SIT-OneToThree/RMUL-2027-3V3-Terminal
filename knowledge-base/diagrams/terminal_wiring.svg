@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f4f5f7"/>
+  <text x="60" y="58" font-size="34" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    RoboMaster 2027 自定义终端：接线与网络总览
+  </text>
+  <text x="60" y="92" font-size="18" fill="#4b5563"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    官方固定地址：终端 192.168.12.2 / 赛事服务器 192.168.12.1 / MQTT 3333 / 视频 UDP 3334
+  </text>
+
+  <rect x="55" y="135" width="420" height="675" fill="#e8eef5" stroke="#94a3b8" stroke-width="2"/>
+  <text x="80" y="175" font-size="24" font-weight="700" fill="#0f172a"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">机器人侧</text>
+
+  <rect x="105" y="225" width="320" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="130" y="265" font-size="22" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">机器人主控与图传发送端</text>
+  <text x="130" y="300" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">VT03 发送端 / 相机 / 机器人控制数据</text>
+  <text x="130" y="326" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">不得把 UART 当原始视频接口</text>
+
+  <rect x="105" y="410" width="320" height="135" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="130" y="450" font-size="21" font-weight="700" fill="#9a3412"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">终端供电</text>
+  <text x="130" y="486" font-size="17" fill="#7c2d12"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">任意内部点对电池负极 ≤ 30 V</text>
+  <text x="130" y="515" font-size="17" fill="#7c2d12"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">保险、反接、TVS、接地必须做</text>
+
+  <rect x="545" y="245" width="260" height="135" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="575" y="287" font-size="22" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">赛事授权无线链路</text>
+  <text x="575" y="322" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">机器人相机图传发送端</text>
+  <text x="575" y="349" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">由赛事系统提供，不由终端自建无线</text>
+
+  <line x1="425" y1="285" x2="545" y2="300" stroke="#1f2937" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="437" y="267" font-size="15" fill="#374151"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">授权图传</text>
+
+  <rect x="860" y="120" width="680" height="700" fill="#eaf2ed" stroke="#6b7280" stroke-width="2"/>
+  <text x="890" y="165" font-size="24" font-weight="700" fill="#14532d"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">操作间 / 自定义终端</text>
+
+  <rect x="900" y="220" width="250" height="155" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="928" y="260" font-size="21" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">运算主机</text>
+  <text x="928" y="296" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">Windows / Linux</text>
+  <text x="928" y="324" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">终端 IP: 192.168.12.2</text>
+  <text x="928" y="351" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">硬件 HEVC 解码优先</text>
+
+  <rect x="1240" y="210" width="280" height="120" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="1268" y="250" font-size="21" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">赛事引擎服务器</text>
+  <text x="1268" y="286" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">192.168.12.1</text>
+  <text x="1268" y="313" font-size="17" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">操作间 RJ45 接入</text>
+
+  <line x1="1150" y1="270" x2="1240" y2="270" stroke="#15803d" stroke-width="5" marker-end="url(#arrowGreen)"/>
+  <text x="1170" y="250" font-size="15" fill="#166534"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">RJ45</text>
+
+  <rect x="900" y="435" width="580" height="78" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="930" y="468" font-size="20" font-weight="700" fill="#075985"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">MQTT TCP 3333</text>
+  <text x="930" y="496" font-size="17" fill="#0c4a6e"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">比赛状态、机器人状态、赛事指令、Protobuf 二进制</text>
+
+  <rect x="900" y="540" width="580" height="78" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="930" y="573" font-size="20" font-weight="700" fill="#166534"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">UDP 3334</text>
+  <text x="930" y="601" font-size="17" fill="#14532d"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">1080p60 HEVC，8 字节大端分片头</text>
+
+  <path d="M1480 330 L1480 393 L1190 393 L1190 435" fill="none"
+        stroke="#0369a1" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="1330" y="385" font-size="15" fill="#075985"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">MQTT</text>
+
+  <path d="M1480 330 L1480 650 L1190 650 L1190 618" fill="none"
+        stroke="#15803d" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  <text x="1330" y="642" font-size="15" fill="#166534"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">视频转发</text>
+
+  <rect x="900" y="680" width="285" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="928" y="714" font-size="20" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">显示器</text>
+  <text x="928" y="744" font-size="16" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">HDMI / DP / 内屏</text>
+
+  <rect x="1205" y="680" width="285" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="1233" y="714" font-size="20" font-weight="700" fill="#111827"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">键鼠 / 自研输入</text>
+  <text x="1233" y="744" font-size="16" fill="#475569"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">USB，失焦必须归零</text>
+
+  <path d="M910 375 L910 435" fill="none" stroke="#0369a1" stroke-width="4"/>
+  <path d="M905 375 L870 375 L870 540 L900 540" fill="none"
+        stroke="#15803d" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  <path d="M1042 618 L1042 680" fill="none" stroke="#1f2937" stroke-width="4"/>
+  <path d="M1350 680 L1350 618" fill="none" stroke="#1f2937" stroke-width="4"/>
+
+  <rect x="60" y="833" width="1480" height="52" fill="#111827"/>
+  <text x="80" y="857" font-size="15" fill="#ffffff"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    终端不得自行增加无线模块。所有地址、端口和帧头以官方 2027 V1.0.0 为准。
+  </text>
+  <text x="80" y="879" font-size="15" fill="#ffffff"
+        font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    图中“视频转发”位置以现场网络说明和抓包结果确认，不能把示意线当物理接口。
+  </text>
+</svg>
